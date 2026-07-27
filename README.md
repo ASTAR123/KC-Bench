@@ -239,37 +239,3 @@ Browse and analyze simulation results(defaults to `data/simulations/`).
 kc view
 ```
 
-
-  
-
----
-
-
-## 📝 Citation
-
-  
-
-If you use $KC$-Bench in your research, please cite this repository and the original $\tau^2$-bench framework:
-
-  
-### Our KC-Bench
-
-```bibtex
-
-@misc{kc-bench2026,
-
-title={KC-Bench: A Dynamic Interactive Benchmark for Evaluating Knowledge Conflicts in LLM Agents},
-
-author={ASTAR123},
-
-year={2026},
-
-publisher={GitHub},
-
-journal={GitHub Repository},
-
-howpublished={\url{https://github.com/ASTAR123/KC-Bench}}
-
-}
-
-```
