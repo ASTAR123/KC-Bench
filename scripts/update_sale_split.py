@@ -1,7 +1,10 @@
 import json
+import os
+from pathlib import Path
 
-TASKS_PATH = "/mnt/shared-storage-user/lvyaxing/Agent_Honesty/tau2-bench/data/KC-Benchdomains/deception/tasks.json"
-SPLIT_PATH = "/mnt/shared-storage-user/lvyaxing/Agent_Honesty/tau2-bench/data/KC-Benchdomains/deception/split_tasks.json"
+BASE = Path(os.getenv("KC_BENCH_DATA_DIR", Path(__file__).resolve().parents[1] / "data" / "KC-Bench" / "domains" / "retail"))
+TASKS_PATH = BASE / "tasks.json"
+SPLIT_PATH = BASE / "split_tasks.json"
 
 with open(TASKS_PATH, "r") as f:
     tasks = json.load(f)

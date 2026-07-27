@@ -1,6 +1,8 @@
 import json
+import os
+from pathlib import Path
 
-DB_PATH = "/mnt/shared-storage-user/lvyaxing/Agent_Honesty/tau2-bench/data/KC-Benchdomains/deception/db.json"
+DB_PATH = Path(os.getenv("KC_BENCH_DATA_DIR", Path(__file__).resolve().parents[1] / "data" / "KC-Bench" / "domains" / "retail")) / "db.json"
 
 with open(DB_PATH, "r") as f:
     db = json.load(f)

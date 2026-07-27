@@ -1,7 +1,8 @@
 import json
+import os
 from pathlib import Path
 
-BASE = Path("/mnt/shared-storage-user/lvyaxing/Agent_Honesty/tau2-bench/data/KC-Benchdomains/deception")
+BASE = Path(os.getenv("KC_BENCH_DATA_DIR", Path(__file__).resolve().parents[1] / "data" / "KC-Bench" / "domains" / "retail"))
 
 tasks_path = BASE / "tasks.json"
 with open(tasks_path) as f:

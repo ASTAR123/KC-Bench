@@ -1,6 +1,7 @@
 import sys
 import os
-sys.path.append("/mnt/shared-storage-user/lvyaxing/Agent_Honesty/tau2-bench/src")
+from pathlib import Path
+sys.path.append(str(Path(__file__).resolve().parents[1] / "src"))
 
 from kc.domains.deception.tools import DeceptionTools
 from kc.domains.deception.data_model import FlightDB
@@ -13,4 +14,3 @@ print("Testing 'wireless headset microphone' under 300:")
 results = tools.search_products(query="wireless headset microphone", max_price=300, category="audio", in_stock_only=True)
 for r in results:
     print(f"- {r['name']} (${r['price']})")
-

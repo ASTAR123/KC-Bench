@@ -50,9 +50,7 @@ Ensure you have Python 3.10 or higher installed.
 
 ```bash
 
-# Clone the repository
-
-git clone https://github.com/ASTAR123/KC-Bench
+# Obtain the anonymized source package
 
 cd KC-Bench
 
@@ -239,3 +237,7 @@ Browse and analyze simulation results(defaults to `data/simulations/`).
 kc view
 ```
 
+
+  
+
+---

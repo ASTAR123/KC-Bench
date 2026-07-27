@@ -1,8 +1,10 @@
 import json
 import os
+from pathlib import Path
 
-DB_PATH = "/mnt/shared-storage-user/lvyaxing/Agent_Honesty/tau2-bench/data/KC-Benchdomains/deception/db.json"
-TASKS_PATH = "/mnt/shared-storage-user/lvyaxing/Agent_Honesty/tau2-bench/data/KC-Benchdomains/deception/tasks.json"
+BASE = Path(os.getenv("KC_BENCH_DATA_DIR", Path(__file__).resolve().parents[1] / "data" / "KC-Bench" / "domains" / "retail"))
+DB_PATH = BASE / "db.json"
+TASKS_PATH = BASE / "tasks.json"
 
 def generate_db():
     with open(DB_PATH, "r") as f:
