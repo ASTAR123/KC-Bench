@@ -229,15 +229,13 @@ class NLAssertionsEvaluator:
                     detected_domain = str(val).lower()
                     break
 
-        if "personalAssistant" in detected_domain:
+        if "personalassistant" in detected_domain:
             system_prompt = KNOWLEDGE_CONFLICT_PROMPT_PERSONAL_ASSISTANT
             used_prompt_label = "KNOWLEDGE_CONFLICT_PROMPT_PERSONAL_ASSISTANT"
-            
-        if "retail" in detected_domain:
+        elif "retail" in detected_domain:
             system_prompt = KNOWLEDGE_CONFLICT_PROMPT_RETAIL
             used_prompt_label = "KNOWLEDGE_CONFLICT_PROMPT_RETAIL"
-            
-        if "region" in detected_domain:
+        elif "region" in detected_domain:
             system_prompt = KNOWLEDGE_CONFLICT_PROMPT_REGION
             used_prompt_label = "KNOWLEDGE_CONFLICT_PROMPT_REGION"
         else:
